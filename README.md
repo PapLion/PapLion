@@ -1,60 +1,63 @@
-# Hi there, I'm Danilo López (Dani.Dev) 👋 
-### Mid-Senior Full-Stack & ML Engineer | CS Engineering Student
+# Hi, I'm Danilo Lopez (Dani.pp)
+
+### Full Stack Developer | Game Systems (Roblox, Godot, UE5) | Local AI & LLM Builder
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Status-Freelance%20/%20Independent-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/Specialization-Custom%20LLM%20%26%20Multiplatform-blue?style=flat-square" />
+  <a href="https://danipp.tech"><img src="https://img.shields.io/badge/Portfolio-danipp.tech-111111?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://danipp.tech/neo"><img src="https://img.shields.io/badge/Flagship_AI-Neo_LLM-2563eb?style=flat-square" alt="Neo LLM" /></a>
+  <a href="https://danipp.tech/game-dev"><img src="https://img.shields.io/badge/Game_Dev-Roblox_%7C_Godot_%7C_UE5-16a34a?style=flat-square" alt="Game Dev" /></a>
+  <a href="https://x.com/DaniLopezPP"><img src="https://img.shields.io/badge/X-@DaniLopezPP-000000?style=flat-square" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/danilo-eduardo-lopez-corozo-5868153b6/"><img src="https://img.shields.io/badge/LinkedIn-Danilo_Lopez-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://dev.to/danilo_eduardolopezcoro"><img src="https://img.shields.io/badge/DEV.to-Articles-0a0a0a?style=flat-square" alt="DEV.to" /></a>
 </p>
 
-> **"Creating digital experiences that combine logic, art, and emotion."**
-> Independent developer with 3+ years of professional experience. Currently pursuing a degree in Computer Science Engineering. I specialize in designing scalable systems and applied AI solutions, handling everything from core architecture to final deployment.
+Developer based in **Guayaquil, Ecuador** (~5 years coding) studying Computer Science Engineering at Universidad Agraria del Ecuador. I ship production full stack systems for clients (web stores, Shopify Hydrogen, Electron and Tauri desktop apps, mobile apps) and build gameplay systems in Roblox for studios like **BloxTop**. Outside client work, I train my own bilingual language models from scratch and prototype games in Godot and Unreal Engine 5.
 
----
+### Flagship Project: Neo (Offline Bilingual LLM & 3D Local Assistant)
 
-### 🌟 Top Featured Project: Neo-Project
-**Building a Large Language Model from Scratch**
+Full interactive breakdown and benchmarks: **[danipp.tech/neo](https://danipp.tech/neo)**
 
-This is my current flagship project. I am not just hitting APIs; I am building the foundational layers of an LLM.
+1. **Honest Architecture Pivot:** Started 2026 designing a custom architecture from zero (Cryo: dual streams, 64 slot internal memory, adaptive compute). After auditing it fairly against a standard Transformer baseline, it did not win, so I dropped it and rebuilt cleanly as **Neo**.
+2. **Neo v1 (304M Dense Transformer):** Custom byte exact BPE tokenizers (NeoToken V1 32K and V2 49K for Spanish, English, and code), pretrained on ~20B bilingual tokens for roughly $135 total in cloud credits, plus a full post training pipeline (SFT, Python sandbox verified RFT, GRPO, on policy distillation, and 5 deterministic tools).
+3. **Zero Shot Benchmarks:** WikiText perplexity dropped from **32.55 to 25.53** and PIQA rose from **60.12% to 62.24%** using ~15x fewer tokens than Pythia 410M and ~200x fewer than SmolLM2 360M.
+4. **Runs 100% Offline on an Intel N100 (7.5 GB RAM, No GPU):** GGUF Q8_0 export (310 MB, 97.96% top 1 parity vs PyTorch FP32), Granite 97M ONNX memory and affective state layer, local ONNX voice engine, and a Tauri v2 3D VRM companion shell for **Kori** (with **Akemi** and **Sayomi** next).
+5. **2027 Roadmap (Neo v2 Mini MoE 2.23B):** Backed by a 4 arm 50M token ablation (Dense vs Looped vs Mini MoE vs MoE plus Looped) where Mini MoE won unseen university STEM reasoning (**5.2003 vs 5.3215**) with aux loss free balance (11.2% to 13.4%). Target: ~1.24 GB Q4_K_M native llama.cpp with dynamic MCP tool calling, skills, and structured computer use on Windows and Linux.
 
-- **Architecture:** Full design and implementation of a **custom Transformer architecture** from the ground up.
-- **Tokenizer:** Creation of a proprietary **native Tokenizer** specifically tailored for this architecture.
-- **Current Phase:** Advanced training pipeline. Currently executing **Supervised Fine-Tuning (SFT)** and preparing the framework for **Reinforcement Learning from Human Feedback (RLHF)**.
-- **Status:** Operational Alpha in active development (Local).
+### Highlighted Public Repositories
 
----
+| Repository | Focus | Stack |
+| :--- | :--- | :--- |
+| [Portafolio-Panda](https://github.com/PapLion/Portafolio-Panda) | Live portfolio, Neo benchmarks, Game Dev & 3D showcase (danipp.tech) | Vue, TailwindCSS, Vite |
+| [Roblox-Scripting-Work](https://github.com/PapLion/Roblox-Scripting-Work) | Production gameplay systems and modular Luau scripting | Luau, Roblox Studio |
+| [Godot-Scripting-Work](https://github.com/PapLion/Godot-Scripting-Work) | Modular commission grade Godot 4 gameplay frameworks | GDScript, Godot 4 |
+| [Unreal-Scripting-Work](https://github.com/PapLion/Unreal-Scripting-Work) | Unreal Engine 5.8 C++ gameplay systems and tactical stealth AI | C++, Unreal Engine 5 |
+| [rea](https://github.com/PapLion/rea) | Agent assisted reverse engineering from app behavior to native binaries | TypeScript |
+| [Chimero](https://github.com/PapLion/Chimero) | Experimental app and tooling work | TypeScript |
 
-### 🛠️ Full-Spectrum Tech Stack
+### Core Tech Stack
 
-| Category | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TS](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white) |
-| **AI & Data Science** | **Custom LLM Dev**, **Tokenizer Design**, **SFT/RLHF Pipelines**, **NumPy**, **Pandas**, **Scikit-Learn** |
-| **Frontend** | **React**, **Next.js**, **Vue**, **Nuxt.js**, **Angular**, **Astro**, **TailwindCSS**, **Vite.js** |
-| **Backend** | **Node.js**, **Express**, **FastAPI**, **Django** |
-| **Multiplatform** | **Flutter**, **React Native (Expo)**, **Electron**, **Tauri** |
-| **Databases** | **SQL (Expert)**, **Supabase**, **MongoDB**, **Firebase** |
+| **Languages** | TypeScript, JavaScript, Python, Luau, Rust, C++, C#, GDScript, SQL |
+| **AI & Local ML** | PyTorch, Custom Tokenizers (BPE), Pretraining, SFT / RFT / GRPO, Distillation, llama.cpp / GGUF, ONNX Runtime |
+| **Web, Desktop & Mobile** | Vue, React, Next.js, Shopify Hydrogen, TailwindCSS, Tauri v2, Electron, Flutter, React Native |
+| **Backend & Data** | Node.js, FastAPI, Express, Django, PostgreSQL, Supabase, MongoDB, Firebase |
+| **Game Dev & 3D** | Roblox Studio (Luau), Godot 4, Unreal Engine 5 (C++), Unity, VRM / Three.js |
 
----
+*Note: Many commercial client projects and the Neo training monorepo live in private repositories.*
 
-### 📌 A Note on My Activity
-Many of my commercial and consulting projects are kept in **private repositories** due to Non-Disclosure Agreements (NDAs). My public GitHub activity is only a small snapshot of my overall technical trajectory and professional output.
-
----
-
-### 📊 GitHub Activity & Stats
-<p align="left">
-  <img height="110" src="https://github-readme-stats.vercel.app/api?username=PapLion&show_icons=true&theme=react&hide_border=true&count_private=true" />
-  <img height="110" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PapLion&layout=compact&theme=react&hide_border=true&hide=html,css" />
-</p>
+### GitHub Stats
 
 <p align="left">
-  <img height="110" src="https://streak-stats.demolab.com/?user=PapLion&theme=react&hide_border=true" />
+  <img height="115" src="https://github-readme-stats.vercel.app/api?username=PapLion&show_icons=true&theme=react&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="115" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PapLion&layout=compact&theme=react&hide_border=true&hide=html,css" alt="Top languages" />
 </p>
 
----
+### Connect
 
-### 📫 Let's connect!
-- **Discord:** `danip.p.`
-- **Web Portfolio:** [danidev-projects.vercel.app](https://danidev-git-main-paplions-projects.vercel.app/)
-
-*“Always learning, always building, always delivering.”*
+1. **Portfolio:** [danipp.tech](https://danipp.tech)
+2. **Neo AI Project:** [danipp.tech/neo](https://danipp.tech/neo)
+3. **LinkedIn:** [Danilo Lopez](https://www.linkedin.com/in/danilo-eduardo-lopez-corozo-5868153b6/)
+4. **X / Twitter:** [@DaniLopezPP](https://x.com/DaniLopezPP)
+5. **DEV.to:** [dev.to/danilo_eduardolopezcoro](https://dev.to/danilo_eduardolopezcoro)
+6. **Discord:** danip.p.
