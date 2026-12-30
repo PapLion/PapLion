@@ -9,6 +9,7 @@
   <a href="https://x.com/DaniLopezPP"><img src="https://img.shields.io/badge/X-@DaniLopezPP-000000?style=flat-square" alt="X" /></a>
   <a href="https://www.linkedin.com/in/danilo-eduardo-lopez-corozo-5868153b6/"><img src="https://img.shields.io/badge/LinkedIn-Danilo_Lopez-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://dev.to/danilo_eduardolopezcoro"><img src="https://img.shields.io/badge/DEV.to-Articles-0a0a0a?style=flat-square" alt="DEV.to" /></a>
+  <a href="https://ko-fi.com/danipp"><img src="https://img.shields.io/badge/Support_Neo-Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" /></a>
 </p>
 
 Developer based in **Guayaquil, Ecuador** (~5 years coding) studying Computer Science Engineering at Universidad Agraria del Ecuador. I ship production full stack systems for clients (web stores, Shopify Hydrogen, Electron and Tauri desktop apps, mobile apps) and build gameplay systems in Roblox for studios like **BloxTop**. Outside client work, I train my own bilingual language models from scratch and prototype games in Godot and Unreal Engine 5.
@@ -60,4 +61,5 @@ Full interactive breakdown and benchmarks: **[danipp.tech/neo](https://danipp.te
 3. **LinkedIn:** [Danilo Lopez](https://www.linkedin.com/in/danilo-eduardo-lopez-corozo-5868153b6/)
 4. **X / Twitter:** [@DaniLopezPP](https://x.com/DaniLopezPP)
 5. **DEV.to:** [dev.to/danilo_eduardolopezcoro](https://dev.to/danilo_eduardolopezcoro)
-6. **Discord:** danip.p.
+6. **Support Neo (Ko-fi):** [ko-fi.com/danipp](https://ko-fi.com/danipp)
+7. **Discord:** danip.p.
