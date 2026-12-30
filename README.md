@@ -12,7 +12,7 @@
   <a href="https://ko-fi.com/danipp"><img src="https://img.shields.io/badge/Support_Neo-Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" /></a>
 </p>
 
-Developer based in **Guayaquil, Ecuador** (~5 years coding) studying Computer Science Engineering at Universidad Agraria del Ecuador. I ship production full stack systems for clients (web stores, Shopify Hydrogen, Electron and Tauri desktop apps, mobile apps) and build gameplay systems in Roblox for studios like **BloxTop**. Outside client work, I train my own bilingual language models from scratch and prototype games in Godot and Unreal Engine 5.
+Developer based in **Guayaquil, Ecuador** (~5 years coding) studying Computer Science Engineering at Universidad Agraria del Ecuador. I ship production full stack systems for clients (web stores, Shopify Hydrogen, Electron and Tauri desktop apps, mobile apps) and build gameplay systems in Roblox for **SCPF**. Outside client work, I train my own bilingual language models from scratch and prototype games in Godot and Unreal Engine 5.
 
 ### Flagship Project: Neo (Offline Bilingual LLM & 3D Local Assistant)
 
@@ -32,7 +32,6 @@ Full interactive breakdown and benchmarks: **[danipp.tech/neo](https://danipp.te
 | [Roblox-Scripting-Work](https://github.com/PapLion/Roblox-Scripting-Work) | Production gameplay systems and modular Luau scripting | Luau, Roblox Studio |
 | [Godot-Scripting-Work](https://github.com/PapLion/Godot-Scripting-Work) | Modular commission grade Godot 4 gameplay frameworks | GDScript, Godot 4 |
 | [Unreal-Scripting-Work](https://github.com/PapLion/Unreal-Scripting-Work) | Unreal Engine 5.8 C++ gameplay systems and tactical stealth AI | C++, Unreal Engine 5 |
-| [rea](https://github.com/PapLion/rea) | Agent assisted reverse engineering from app behavior to native binaries | TypeScript |
 | [Chimero](https://github.com/PapLion/Chimero) | Experimental app and tooling work | TypeScript |
 
 ### Core Tech Stack
